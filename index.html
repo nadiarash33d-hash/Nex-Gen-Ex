@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexGen Extensions | Premium Browser Tools</title>
+    <meta name="description"
+        content="Discover and buy premium browser extensions. Boost your productivity, compare prices, and translate instantly.">
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Ionicons for icons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+    <div class="background-effects">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <ion-icon name="cube-outline"></ion-icon>
+                <span>NexGen Exts</span>
+            </a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#store">Store</a>
+                <a href="#about">About</a>
+            </div>
+            <div class="nav-actions">
+                <div class="nav-search">
+                    <ion-icon name="search-outline"></ion-icon>
+                    <input type="text" id="navSearchInput" placeholder="Search...">
+                </div>
+                <button class="cart-btn" id="cartBtn">
+                    <ion-icon name="cart-outline"></ion-icon>
+                    <span class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <span class="badge">New Release: Web Scraper Pro 🚀</span>
+            <h1 class="hero-title">Supercharge Your Browser with <span>Premium Extensions</span></h1>
+            <p class="hero-subtitle">Elevate your digital life. Browse directly to our marketplace of self-crafted,
+                powerful add-ons created to make you faster, smarter, and more efficient.</p>
+            <div class="hero-buttons">
+                <a href="#store" class="btn btn-primary">
+                    Explore Store
+                    <ion-icon name="arrow-forward-outline"></ion-icon>
+                </a>
+                <a href="#features" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="glass-mockup">
+                <div class="mockup-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                </div>
+                <div class="mockup-body">
+                    <div class="mockup-ext-item">
+                        <div class="m-icon"><ion-icon name="language"></ion-icon></div>
+                        <div class="m-info">
+                            <h4>Translator Pro</h4>
+                            <p>Active</p>
+                        </div>
+                        <div class="m-toggle active"></div>
+                    </div>
+                    <div class="mockup-ext-item">
+                        <div class="m-icon"><ion-icon name="pricetag"></ion-icon></div>
+                        <div class="m-info">
+                            <h4>Price Comparator</h4>
+                            <p>Active</p>
+                        </div>
+                        <div class="m-toggle active"></div>
+                    </div>
+                    <div class="mockup-ext-item">
+                        <div class="m-icon"><ion-icon name="color-palette"></ion-icon></div>
+                        <div class="m-info">
+                            <h4>Color Picker</h4>
+                            <p>Inactive</p>
+                        </div>
+                        <div class="m-toggle"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="store" class="store-section">
+        <div class="section-header">
+            <h2>Extension Marketplace</h2>
+            <p>Find the perfect tool for your workflow.</p>
+        </div>
+
+        <div class="store-controls">
+            <div class="search-box">
+                <ion-icon name="search-outline"></ion-icon>
+                <input type="text" id="searchInput" placeholder="Search extensions...">
+            </div>
+            <div class="filter-tabs">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="productivity">Productivity</button>
+                <button class="filter-btn" data-filter="shopping">Shopping</button>
+                <button class="filter-btn" data-filter="tools">Developer Tools</button>
+            </div>
+        </div>
+
+        <div class="extensions-grid" id="extensionsGrid">
+            <!-- Dynamically populated via JS -->
+        </div>
+        <section id="suggest" class="suggest-section">
+            <div class="suggest-container">
+                <div class="suggest-content">
+                    <h2>Can't find what you need?</h2>
+                    <p>Tell us what extension you want. We will build it just for you!</p>
+
+                    <form id="suggestForm" class="suggest-form">
+                        <input type="text" id="suggestName" placeholder="What does it do? e.g., 'Auto refresh page'"
+                            required>
+                        <textarea id="suggestDesc" placeholder="Describe the features you want in detail..." rows="3"
+                            required></textarea>
+                        <button type="submit" class="btn btn-primary">
+                            <ion-icon name="send-outline"></ion-icon> Suggest Extension
+                        </button>
+                    </form>
+                </div>
+                <div class="suggest-visual">
+                    <ion-icon name="bulb-outline"></ion-icon>
+                </div>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <ion-icon name="cube-outline"></ion-icon>
+                        <span>NexGen Exts</span>
+                    </a>
+                    <p>Crafting powerful browser experiences for modern users.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Contact Support</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NexGen Extensions. All Rights Reserved.</p>
+            </div>
+        </footer>
+
+        <!-- Cart Modal -->
+        <div class="modal-overlay" id="cartModal">
+            <div class="cart-modal">
+                <div class="cart-header">
+                    <h3>Your Cart</h3>
+                    <button class="close-modal" id="closeCartBtn"><ion-icon name="close-outline"></ion-icon></button>
+                </div>
+                <div class="cart-items" id="cartItems">
+                    <!-- Cart items dynamically added here -->
+                    <div class="empty-cart-msg">Your cart is empty.</div>
+                </div>
+                <div class="cart-footer">
+                    <div class="cart-total">
+                        <span>Total:</span>
+                        <span id="cartTotalAmt">$0.00</span>
+                    </div>
+                    <button class="btn btn-primary btn-block" id="checkoutBtn">Proceed to Checkout</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Toast Notification -->
+        <div class="toast-container" id="toastContainer">
+            <div class="toast" id="successToast">
+                <ion-icon name="checkmark-circle"></ion-icon>
+                <p>Thank you for your suggestion! Your requested extension will be developed within 24 hours, after
+                    which it will be available for purchase.</p>
+            </div>
+        </div>
+        </div>
+
+        <script src="script.js"></script>
+</body>
+
+</html>
